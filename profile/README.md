@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://tasalio.com">
     <picture>
-      <source srcset="https://raw.githubusercontent.com/tasalio/spec/main/.github/readme/logo-white.svg" media="(prefers-color-scheme: dark)" />
-      <img src="https://raw.githubusercontent.com/tasalio/spec/main/.github/readme/logo.svg" alt="Tasalio" width="260" />
+      <source srcset="https://raw.githubusercontent.com/tasalio/spec/main/readme/assets/logo-white.svg" media="(prefers-color-scheme: dark)" />
+      <img src="https://raw.githubusercontent.com/tasalio/spec/main/readme/assets/logo.svg" alt="Tasalio" width="260" />
     </picture>
   </a>
 </p>
