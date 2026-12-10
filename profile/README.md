@@ -8,7 +8,7 @@
 </p>
 <p align="center">Your whole product, run from your coding agent.</p>
 
-Tasalio is error tracking, session replay, logs, traces, product and web analytics, and uptime checks in one place, built for your coding agent to read and act on. Hosted in Gravelines, France.
+Tasalio is error tracking, session replay, logs, traces, product and web analytics, uptime checks, and heartbeats from code in one place, built for your coding agent to read and act on. A scheduled job checks in by its heartbeat's handle from any server SDK or the CLI, and the first check-in creates the heartbeat. Hosted in Gravelines, France.
 
 ## SDKs
 
